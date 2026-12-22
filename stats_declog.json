@@ -1,0 +1,315 @@
+{
+ "n": 5471,
+ "start": "2026-10-28 22:43:34",
+ "end": "2026-11-03 23:50:21",
+ "span_days": 6.05,
+ "by_source": {
+  "backend_engine": 5249,
+  "Watering Engine": 95,
+  "Firmware": 89,
+  "Farmer Override": 31,
+  "Farmer Response": 7
+ },
+ "by_action": {
+  "Pump OFF": 3373,
+  "Pump ON": 2060,
+  "Override !\u2019 Force": 15,
+  "Override !\u2019 Auto": 14,
+  "Farmer said: Water": 7,
+  "Override !\u2019 Prevent": 2
+ },
+ "n_templates": 15,
+ "reason_present_pct": 100.0,
+ "templates": {
+  "Soil moisture #% is at/above the #% threshold.": 3099,
+  "Moisture #% is below the #% threshold and no rain is expected today.": 1975,
+  "Rain timing is unclear and there is no cooling trend -- asking farmer; will auto-water in # min if there is no response.": 177,
+  "Offline autonomy: soil moisture at/below crop's low threshold": 44,
+  "Override set to FORCE: watering will run regardless of the decision tree.": 37,
+  "Hardware failsafe: max continuous runtime exceeded": 37,
+  "Temperature baseline dropped #\u00b0C (>= #\u00b0C); re-checking in # min before watering.": 25,
+  "Farmer set the watering override to \"force\"": 15,
+  "Override cleared back to AUTO.": 14,
+  "Farmer set the watering override to \"auto\"": 14,
+  "Override set to PREVENT: auto-watering is disabled.": 13,
+  "Offline autonomy: soil moisture at/above crop's high threshold": 8,
+  "Farmer answered the ask-farmer prompt: water now": 7,
+  "Farmer answered the ASK_FARMER prompt directly.": 4,
+  "Farmer set the watering override to \"prevent\"": 2
+ },
+ "active_days": [
+  "2026-10-28",
+  "2026-10-29",
+  "2026-10-30",
+  "2026-10-31",
+  "2026-11-02",
+  "2026-11-03"
+ ],
+ "backend": {
+  "n": 5249,
+  "dt_median_s": 5.0,
+  "dt_p10_s": 1.0,
+  "dt_p90_s": 300.0,
+  "decision_changes": 121,
+  "pump_state_changes": 63,
+  "redundancy_pct": 97.7,
+  "thresholds_used": {
+   "35": 25,
+   "45": 398,
+   "50": 4460,
+   "55": 88,
+   "60": 56
+  },
+  "reason_vs_field_agree_pct": 99.9,
+  "longest_constant_input": {
+   "value": 46.0,
+   "hours": 35.9,
+   "n": 33,
+   "t0": "2026-11-02 11:50:17",
+   "t1": "2026-11-03 23:42:07"
+  }
+ },
+ "firmware": {
+  "n": 89,
+  "low_on": 44,
+  "high_off": 8,
+  "failsafe": 37,
+  "failsafe_runtime_min_median": 30.03,
+  "failsafe_runtime_min_range": [
+   30.03,
+   55.78
+  ],
+  "restart_after_failsafe_s_median": 2.0,
+  "restart_after_failsafe_s_max": 351690.0,
+  "n_restarts": 34,
+  "restarts_within_5s": 23,
+  "commanded_on_h": 18.53,
+  "night_episode": {
+   "t0": "2026-10-28 23:21:30",
+   "t1": "2026-10-29 08:22:37",
+   "failsafe_cycles": 19,
+   "m_start": 18.8,
+   "m_min": 0.1,
+   "on_hours": 9.36,
+   "cycles_without_rise": 16
+  },
+  "high_runs_min": [
+   20.95,
+   11.08,
+   1.65,
+   0.28,
+   0.3,
+   0.3,
+   21.4
+  ]
+ },
+ "overrides_slowest": [
+  {
+   "mode": "FORCE",
+   "s": 0.0
+  },
+  {
+   "mode": "FORCE",
+   "s": 40012.0
+  }
+ ],
+ "overrides": {
+  "n": 31,
+  "by_mode": {
+   "FORCE": 15,
+   "AUTO": 14,
+   "PREVENT": 2
+  },
+  "ack_s_median": 0.0,
+  "ack_s_max": 40012.0,
+  "ack_within_2s_pct": 96.8
+ },
+ "ask_farmer": {
+  "prompts": 177,
+  "prompt_episodes": 7,
+  "water_now_replies": 7,
+  "direct_answers": 4,
+  "auto_water_timeout_logged": 0
+ },
+ "cooling_defer": {
+  "n": 25,
+  "drop_C_range": [
+   4.7,
+   11.3
+  ]
+ },
+ "no_rain_irrigate": 1975,
+ "checker": {
+  "n": 164,
+  "by_source": {
+   "Firmware": 89,
+   "Watering Engine": 75
+  },
+  "consistent": 86,
+  "flagged": 78,
+  "table": {
+   "above|OFF": {
+    "Consistent": 21,
+    "Flagged": 0
+   },
+   "above|ON": {
+    "Consistent": 0,
+    "Flagged": 3
+   },
+   "below|OFF": {
+    "Consistent": 0,
+    "Flagged": 47
+   },
+   "below|ON": {
+    "Consistent": 61,
+    "Flagged": 0
+   },
+   "inside|OFF": {
+    "Consistent": 0,
+    "Flagged": 18
+   },
+   "inside|ON": {
+    "Consistent": 4,
+    "Flagged": 10
+   }
+  },
+  "rule_match_pct": 97.6,
+  "flag_categories": {
+   "failsafe stop below band": 37,
+   "ask-farmer / cooling hold": 11,
+   "FORCE override": 10,
+   "threshold decision inside band": 9,
+   "other": 9,
+   "PREVENT override": 2
+  },
+  "other_examples": [
+   {
+    "t": "2026-10-29 11:43:10",
+    "source": "Watering Engine",
+    "action": "Pump OFF",
+    "reason": "Soil moisture 99.0% is at/above the 50% threshold.",
+    "moist": "33.4",
+    "band": "50.0\u201370.0"
+   },
+   {
+    "t": "2026-10-29 11:43:27",
+    "source": "Watering Engine",
+    "action": "Pump OFF",
+    "reason": "Soil moisture 99.0% is at/above the 50% threshold.",
+    "moist": "33.4",
+    "band": "50.0\u201370.0"
+   },
+   {
+    "t": "2026-10-29 11:46:14",
+    "source": "Watering Engine",
+    "action": "Pump OFF",
+    "reason": "Soil moisture 99.0% is at/above the 50% threshold.",
+    "moist": "33.4",
+    "band": "50.0\u201370.0"
+   },
+   {
+    "t": "2026-10-30 21:36:22",
+    "source": "Watering Engine",
+    "action": "Pump OFF",
+    "reason": "Soil moisture 49.7% is at/above the 45% threshold.",
+    "moist": "42.8",
+    "band": "45.0\u201365.0"
+   },
+   {
+    "t": "2026-10-31 11:55:05",
+    "source": "Watering Engine",
+    "action": "Pump OFF",
+    "reason": "Soil moisture 60.2% is at/above the 45% threshold.",
+    "moist": "42.8",
+    "band": "45.0\u201365.0"
+   },
+   {
+    "t": "2026-10-31 13:04:29",
+    "source": "Watering Engine",
+    "action": "Pump OFF",
+    "reason": "Soil moisture 79.0% is at/above the 45% threshold.",
+    "moist": "42.8",
+    "band": "45.0\u201365.0"
+   },
+   {
+    "t": "2026-10-31 13:16:29",
+    "source": "Watering Engine",
+    "action": "Pump OFF",
+    "reason": "Soil moisture 78.6% is at/above the 45% threshold.",
+    "moist": "42.8",
+    "band": "45.0\u201365.0"
+   },
+   {
+    "t": "2026-10-31 13:19:29",
+    "source": "Watering Engine",
+    "action": "Pump OFF",
+    "reason": "Soil moisture 57.3% is at/above the 45% threshold.",
+    "moist": "42.8",
+    "band": "45.0\u201365.0"
+   },
+   {
+    "t": "2026-11-03 23:41:44",
+    "source": "Watering Engine",
+    "action": "Pump OFF",
+    "reason": "Soil moisture 46.0% is at/above the 45% threshold.",
+    "moist": "42.8",
+    "band": "45.0\u201365.0"
+   }
+  ],
+  "bands_31oct": {
+   "55.0\u201375.0": 14,
+   "45.0\u201365.0": 10
+  }
+ },
+ "watering_engine": {
+  "n": 95,
+  "with_value": 47,
+  "mismatch_gt5": 23
+ },
+ "threshold_alignment": {
+  "n": 3841,
+  "aligned_pct": 98.9,
+  "pairs": [
+   {
+    "thr": 45.0,
+    "lo": 45.0,
+    "n": 173
+   },
+   {
+    "thr": 45.0,
+    "lo": 50.0,
+    "n": 1
+   },
+   {
+    "thr": 45.0,
+    "lo": 55.0,
+    "n": 4
+   },
+   {
+    "thr": 50.0,
+    "lo": 50.0,
+    "n": 3540
+   },
+   {
+    "thr": 50.0,
+    "lo": 60.0,
+    "n": 12
+   },
+   {
+    "thr": 55.0,
+    "lo": 45.0,
+    "n": 27
+   },
+   {
+    "thr": 55.0,
+    "lo": 55.0,
+    "n": 59
+   },
+   {
+    "thr": 60.0,
+    "lo": 60.0,
+    "n": 25
+   }
+  ]
+ }
+}

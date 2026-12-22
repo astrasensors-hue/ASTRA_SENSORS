@@ -1,0 +1,411 @@
+{
+ "integrity": {
+  "D1": {
+   "n": 295,
+   "span_h": 24.5,
+   "expected": 295,
+   "completeness_pct": 100.0,
+   "n_gaps": 0,
+   "gap_total_h": 0.0,
+   "longest_gap_h": 0.0,
+   "dt_median": 300.0,
+   "dt_iqr": [
+    300.0,
+    300.0
+   ],
+   "within_5s": 100.0
+  },
+  "D2": {
+   "n": 414,
+   "span_h": 34.65,
+   "expected": 417,
+   "completeness_pct": 99.3,
+   "n_gaps": 0,
+   "gap_total_h": 0.0,
+   "longest_gap_h": 0.0,
+   "dt_median": 300.0,
+   "dt_iqr": [
+    300.0,
+    300.0
+   ],
+   "within_5s": 98.5
+  },
+  "D3": {
+   "n": 3957,
+   "span_h": 386.88,
+   "expected": 4644,
+   "completeness_pct": 85.2,
+   "n_gaps": 8,
+   "gap_total_h": 55.57,
+   "longest_gap_h": 31.16,
+   "dt_median": 300.547,
+   "dt_iqr": [
+    300.211,
+    300.936
+   ],
+   "within_5s": 97.6,
+   "jitter_std_s": 2.661,
+   "jitter_mean_s": 300.697,
+   "short_intervals": 8
+  }
+ },
+ "faults": {
+  "D1": {
+   "moist_zero": 0,
+   "moist_full": 0,
+   "soil_bus_fail": 1
+  },
+  "D2": {
+   "moist_zero": 1,
+   "moist_full": 0,
+   "soil_bus_fail": 0
+  },
+  "D3": {
+   "moist_zero": 484,
+   "moist_full": 63,
+   "soil_bus_fail": 0,
+   "lux_sat": 8,
+   "lux_max": 54612.0,
+   "lux_day_samples": 1557,
+   "lux_sat_frac_day_pct": 0.5,
+   "lux_sat_days": [
+    "2026-10-15",
+    "2026-10-17",
+    "2026-10-19",
+    "2026-10-20"
+   ],
+   "lux_fractional_from": "2026-10-24 06:11:03.158000+05:30",
+   "lux_max_after_frac": 45729.4
+  },
+  "D3_tail": {
+   "n": 39,
+   "lux_max": 35.0,
+   "moist_zero": 39
+  }
+ },
+ "diurnal_days": [
+  {
+   "date": "2026-10-13",
+   "n": 288,
+   "air_rng": 25.3,
+   "soil_rng": 13.809999999999999,
+   "air_max": 46.0,
+   "soil_max": 34.0,
+   "lux_max": 15704.0,
+   "xc_lag_min": 85,
+   "peak_lag_min": 95.1822,
+   "t_air_max": "14:38",
+   "t_soil_max": "16:14",
+   "moist_rng": 13.61
+  },
+  {
+   "date": "2026-10-14",
+   "n": 270,
+   "air_rng": 19.9,
+   "soil_rng": 12.120000000000001,
+   "air_max": 41.5,
+   "soil_max": 32.56,
+   "lux_max": 21143.0,
+   "xc_lag_min": 65,
+   "peak_lag_min": 75.16958333333334,
+   "t_air_max": "14:23",
+   "t_soil_max": "15:38",
+   "moist_rng": 92.12
+  },
+  {
+   "date": "2026-10-17",
+   "n": 286,
+   "air_rng": 18.499999999999996,
+   "soil_rng": 13.060000000000002,
+   "air_max": 42.8,
+   "soil_max": 30.44,
+   "lux_max": 54612.0,
+   "xc_lag_min": 20,
+   "peak_lag_min": 5.017766666666666,
+   "t_air_max": "14:59",
+   "t_soil_max": "15:04",
+   "moist_rng": 15.150000000000006
+  },
+  {
+   "date": "2026-10-19",
+   "n": 287,
+   "air_rng": 20.2,
+   "soil_rng": 15.880000000000003,
+   "air_max": 45.0,
+   "soil_max": 33.38,
+   "lux_max": 54612.0,
+   "xc_lag_min": 15,
+   "peak_lag_min": -10.009816666666667,
+   "t_air_max": "15:48",
+   "t_soil_max": "15:38",
+   "moist_rng": 23.57
+  },
+  {
+   "date": "2026-10-20",
+   "n": 284,
+   "air_rng": 20.400000000000002,
+   "soil_rng": 14.680000000000003,
+   "air_max": 45.6,
+   "soil_max": 32.06,
+   "lux_max": 54612.0,
+   "xc_lag_min": 15,
+   "peak_lag_min": -5.015933333333334,
+   "t_air_max": "15:55",
+   "t_soil_max": "15:50",
+   "moist_rng": 54.300000000000004
+  },
+  {
+   "date": "2026-10-21",
+   "n": 287,
+   "air_rng": 20.300000000000004,
+   "soil_rng": 15.440000000000001,
+   "air_max": 46.2,
+   "soil_max": 33.25,
+   "lux_max": 52128.0,
+   "xc_lag_min": 20,
+   "peak_lag_min": 10.027333333333333,
+   "t_air_max": "15:19",
+   "t_soil_max": "15:29",
+   "moist_rng": 47.85
+  },
+  {
+   "date": "2026-10-23",
+   "n": 287,
+   "air_rng": 19.0,
+   "soil_rng": 15.059999999999999,
+   "air_max": 46.1,
+   "soil_max": 34.12,
+   "lux_max": 46441.0,
+   "xc_lag_min": 20,
+   "peak_lag_min": 0.0,
+   "t_air_max": "15:14",
+   "t_soil_max": "15:14",
+   "moist_rng": 0.77
+  },
+  {
+   "date": "2026-10-24",
+   "n": 287,
+   "air_rng": 4.0,
+   "soil_rng": 10.93,
+   "air_max": 29.4,
+   "soil_max": 28.62,
+   "lux_max": 45146.6,
+   "xc_lag_min": 0,
+   "peak_lag_min": 981.54755,
+   "t_air_max": "00:00",
+   "t_soil_max": "16:21",
+   "moist_rng": 60.0
+  },
+  {
+   "date": "2026-10-25",
+   "n": 287,
+   "air_rng": 9.100000000000001,
+   "soil_rng": 16.56,
+   "air_max": 32.0,
+   "soil_max": 32.94,
+   "lux_max": 45729.4,
+   "xc_lag_min": -40,
+   "peak_lag_min": -55.093333333333334,
+   "t_air_max": "17:04",
+   "t_soil_max": "16:09",
+   "moist_rng": 6.598
+  },
+  {
+   "date": "2026-10-26",
+   "n": 276,
+   "air_rng": 24.4,
+   "soil_rng": 17.130000000000003,
+   "air_max": 45.3,
+   "soil_max": 32.88,
+   "lux_max": 45052.0,
+   "xc_lag_min": 40,
+   "peak_lag_min": 55.07521666666666,
+   "t_air_max": "15:21",
+   "t_soil_max": "16:16",
+   "moist_rng": 79.19
+  }
+ ],
+ "diurnal_summary": {
+  "n_days": 10,
+  "air_rng_median": 20.05,
+  "soil_rng_median": 14.87,
+  "amp_ratio_median": 0.74,
+  "xc_lag_median": 20.0,
+  "xc_lag_range": [
+   -40,
+   85
+  ],
+  "air_max_median": 45.1,
+  "air_max_max": 46.2,
+  "r_air_soil": 0.807
+ },
+ "dht22_radiative": {
+  "n": 936,
+  "slope_C_per_klux": 0.168,
+  "intercept": 7.2,
+  "r": 0.313
+ },
+ "moisture_temp_xsens": {
+  "window": [
+   "2026-10-15 18:00:00+05:30",
+   "2026-10-21 18:00:00+05:30"
+  ],
+  "n": 1570,
+  "slope_pct_per_C": 1.499,
+  "r": 0.759,
+  "p": 3.766287142180137e-294
+ },
+ "drydown_predawn": [
+  {
+   "date": "2026-10-16",
+   "pre_dawn": 82.99
+  },
+  {
+   "date": "2026-10-17",
+   "pre_dawn": 80.56
+  },
+  {
+   "date": "2026-10-18",
+   "pre_dawn": 70.86
+  },
+  {
+   "date": "2026-10-19",
+   "pre_dawn": 56.9
+  },
+  {
+   "date": "2026-10-20",
+   "pre_dawn": 38.58
+  },
+  {
+   "date": "2026-10-21",
+   "pre_dawn": 31.75
+  },
+  {
+   "date": "2026-10-22",
+   "pre_dawn": 0.0
+  }
+ ],
+ "drydown_rate_pct_per_day": -13.53,
+ "moisture_daily_swing": {
+  "median": 23.6,
+  "min": 15.2,
+  "max": 54.3,
+  "n": 3
+ },
+ "ec_temp_diurnal": {
+  "slope_uS_per_C": -1.81,
+  "r": -0.276
+ },
+ "ec_vs_moisture_daily": {
+  "n_days": 7,
+  "spearman": 0.893,
+  "p": 0.006807187408935393,
+  "ec_first": 535.9,
+  "ec_last": 130.0,
+  "m_first": 85.5,
+  "m_last": 0.0
+ },
+ "d2_ec_drift": {
+  "hours": 26.6,
+  "ec_slope_uS_per_h": 27.1,
+  "ec_r": 0.886,
+  "ec_start": 455.4,
+  "ec_end": 1154.1,
+  "m_slope_pct_per_h": -0.31,
+  "m_start": 74.27,
+  "m_end": 69.53,
+  "soil_temp_range": [
+   26.19,
+   29.19
+  ]
+ },
+ "d2_late_drop": {
+  "m_at_13": 69.42,
+  "m_end": 43.29
+ },
+ "summary_D2": {
+  "moisture": {
+   "min": 43.29,
+   "max": 78.51,
+   "mean": 68.88
+  },
+  "soil_temp_c": {
+   "min": 26.19,
+   "max": 29.19,
+   "mean": 27.58
+  },
+  "air_temp_c": {
+   "min": 29.7,
+   "max": 34.5,
+   "mean": 33.22
+  },
+  "humidity_pct": {
+   "min": 46.7,
+   "max": 69.7,
+   "mean": 53.84
+  },
+  "ec_uscm": {
+   "min": 20.6,
+   "max": 1196.3,
+   "mean": 725.13
+  }
+ },
+ "summary_D3": {
+  "soil_temp_c": {
+   "min": 15.75,
+   "max": 34.12,
+   "mean": 22.5
+  },
+  "air_temp_c": {
+   "min": 20.7,
+   "max": 46.2,
+   "mean": 28.91
+  },
+  "humidity_pct": {
+   "min": 24.8,
+   "max": 88.0,
+   "mean": 44.4
+  },
+  "ec_uscm": {
+   "min": 51.4,
+   "max": 1606.9,
+   "mean": 372.96
+  },
+  "light_lux": {
+   "min": 0.0,
+   "max": 54612.0,
+   "mean": 4851.81
+  },
+  "moisture_unclipped": {
+   "min": 0.01,
+   "max": 99.99,
+   "mean": 51.04
+  }
+ },
+ "summary_D1": {
+  "moisture": {
+   "min": 52.85,
+   "max": 70.25,
+   "mean": 61.28
+  },
+  "soil_temp_c": {
+   "min": 29.56,
+   "max": 31.31,
+   "mean": 30.19
+  },
+  "air_temp_c": {
+   "min": 31.1,
+   "max": 33.2,
+   "mean": 31.88
+  },
+  "humidity_pct": {
+   "min": 50.9,
+   "max": 71.0,
+   "mean": 65.06
+  }
+ },
+ "d3_disturbed_interval": [
+  "2026-10-14 12:00",
+  "2026-10-15 17:28"
+ ]
+}

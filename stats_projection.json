@@ -1,0 +1,17 @@
+{
+ "TAW_mm": 114.99999999999999,
+ "base_irr_mm_mean": 1800.0,
+ "astra_irr_mm_mean": 1161.3,
+ "reduction_pct_mean": 35.5,
+ "reduction_pct_p5_p95": [
+  28.9,
+  43.4
+ ],
+ "over_events_base": 2609,
+ "over_events_astra": 44,
+ "over_reduction_pct": 98.3,
+ "n_irr_base": 30.0,
+ "n_irr_astra": 29.0,
+ "stress_days_base": 0.0,
+ "stress_days_astra": 30.6
+}
